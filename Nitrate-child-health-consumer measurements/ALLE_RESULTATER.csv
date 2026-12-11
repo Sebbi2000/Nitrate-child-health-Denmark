@@ -1,0 +1,120 @@
+"specifikation";"alder";"diagnose";"effekt_pct";"CI_nedre";"CI_oevre";"p_vaerdi";"N";"status"
+"HOVED";"10-14";"Ondartet svulst i tarm, undtagen endetarm";5,53882522689186e+27;6,71626264376718e+26;4,56780601373949e+28;0;14;"OK"
+"HOVED";"5-9";"Ondartet svulst i tarm, undtagen endetarm";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+The dependent variable is a constant. The estimation with fixed-effects cannot be done."
+"HOVED";"10-14";"Ondartet svulst i fordøjelses organer eller bughinde";-8,19531084502033;-13,2010463249494;-2,90089230344026;0,00279832082926241;9;"OK"
+"HOVED";"5-9";"Ondartet svulst i fordøjelses organer eller bughinde";-38,1173794488389;-73,2867091606922;43,354061067012;0,262826965765578;30;"OK"
+"HOVED";"10-14";"Ondartet svulst i livmoder";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+All observations are either fixed-effects singletons or are perfectly explained by the fixed-effects. The estimation
+cannot be done."
+"HOVED";"5-9";"Ondartet svulst i livmoder";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+All observations are either fixed-effects singletons or are perfectly explained by the fixed-effects. The estimation
+cannot be done."
+"HOVED";"10-14";"Ondartet svulst i kvindlige kønsorganer iøvrigt";81,3442136359347;-15,3006339251249;288,264108023715;0,125409033551495;25;"OK"
+"HOVED";"5-9";"Ondartet svulst i kvindlige kønsorganer iøvrigt";-99,6306929256237;-99,6306929256237;-99,6306929256237;0;4;"OK"
+"HOVED";"10-14";"Ondartet svulst i mandlige kønsorganer";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+The dependent variable is a constant. The estimation with fixed-effects cannot be done."
+"HOVED";"5-9";"Ondartet svulst i mandlige kønsorganer";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+All observations are either fixed-effects singletons or are perfectly explained by the fixed-effects. The estimation
+cannot be done."
+"HOVED";"10-14";"Ondartet svulst i urinorganer";-2,6492887495258;-37,4054593036243;51,405551914561;0,905148178669658;29;"OK"
+"HOVED";"5-9";"Ondartet svulst i urinorganer";1,641636436442;-8,97479649823535;13,4962830077888;0,772350676187547;174;"OK"
+"HOVED";"10-14";"Ondartet svulst i andre og uspecificeret organer";-0,602112879374517;-6,18464331533826;5,31260886481197;0,837739550216678;377;"OK"
+"HOVED";"5-9";"Ondartet svulst i andre og uspecificeret organer";-2,74055862029506;-5,47795640659587;0,0761153470485221;0,0564217634898045;572;"OK"
+"HOVED";"10-14";"Svulst i lymfe og bloddannende væv";-3,37863940207249;-9,22394818916576;2,84306419548985;0,28036207562694;429;"OK"
+"HOVED";"5-9";"Svulst i lymfe og bloddannende væv";-1,46499757965193;-3,48913927504736;0,601596846682395;0,163432728711416;640;"OK"
+"HOVED";"10-14";"Tyreotoksikose med/uden struma";1,87841401948603;-8,65831923473161;13,6306137150958;0,738298981115893;245;"OK"
+"HOVED";"5-9";"Tyreotoksikose med/uden struma";9,25212079752029;-9,81062805607374;32,3440405614199;0,365725498197479;96;"OK"
+"HOVED";"10-14";"Andre sygdomme i skjoldbruskkirtel";0,593413980878821;-6,98170907697155;8,78543172441055;0,882246745845665;278;"OK"
+"HOVED";"5-9";"Andre sygdomme i skjoldbruskkirtel";-1,47255347478099;-11,4116121071135;9,58160487712634;0,784510724202305;180;"OK"
+"HOVED";"10-14";"Sukkersyge";-0,126722293601256;-3,30304488320255;3,15393683049614;0,938705432188628;489;"OK"
+"HOVED";"5-9";"Sukkersyge";0,363627326823268;-0,959229405547701;1,70415304464211;0,591834909597394;670;"OK"
+"HOVED";"10-14";"Andre endokrine/stofskift sygdomme";2,23138803476752;0,0200064332039673;4,49166194060222;0,04793668536805;483;"OK"
+"HOVED";"5-9";"Andre endokrine/stofskift sygdomme";0,102343369514069;-0,852759192697139;1,0666466003159;0,834349990170138;683;"OK"
+"HOVED";"10-14";"Neuroser, forstyrrelser eller åndssvaghed";-0,814614564475113;-3,21090021510617;1,64099785882128;0,512126654660091;483;"OK"
+"HOVED";"5-9";"Neuroser, forstyrrelser eller åndssvaghed";1,0343600616987;-1,36378480582806;3,49081108781359;0,401125438514292;673;"OK"
+"HOVED";"10-14";"Andre sygdomme i nervesystemet";-0,133751169589058;-2,42104606453664;2,2071589541087;0,909856943952035;489;"OK"
+"HOVED";"5-9";"Andre sygdomme i nervesystemet";-0,821694559057262;-1,95735275831272;0,327118319124375;0,16026069188812;683;"OK"
+"HOVED";"10-14";"Ikke-infektiøs tarmbetændelse mv.";2,83877386825482;0,431858740967117;5,3033722894952;0,0205235646681883;489;"OK"
+"HOVED";"5-9";"Ikke-infektiøs tarmbetændelse mv.";0,688622557164242;-0,240666118874966;1,62656784116;0,146875946642623;683;"OK"
+"HOVED";"10-14";"Andre sygdomme i urinorganer";-0,358083213497828;-3,32587866201673;2,7008204830439;0,816127010300183;483;"OK"
+"HOVED";"5-9";"Andre sygdomme i urinorganer";-0,372458445196389;-1,94575055387181;1,22607732271056;0,645892956890976;683;"OK"
+"RB1";"10-14";"Ondartet svulst i tarm, undtagen endetarm";-6,07766104700698;-20,4999471040144;10,961004842883;0,461012616137819;78;"OK"
+"RB1";"5-9";"Ondartet svulst i tarm, undtagen endetarm";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+All observations are either fixed-effects singletons or are perfectly explained by the fixed-effects. The estimation
+cannot be done."
+"RB1";"10-14";"Ondartet svulst i fordøjelses organer eller bughinde";18,6432400112614;-9,33557694271498;55,2562507509248;0,212840211979331;35;"OK"
+"RB1";"5-9";"Ondartet svulst i fordøjelses organer eller bughinde";-38,1173794488389;-73,2867091606922;43,354061067012;0,262826965765578;30;"OK"
+"RB1";"10-14";"Ondartet svulst i livmoder";461,281951063797;153,152544981376;1144,45688907911;2,17246751009729e-05;6;"OK"
+"RB1";"5-9";"Ondartet svulst i livmoder";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+All observations are either fixed-effects singletons or are perfectly explained by the fixed-effects. The estimation
+cannot be done."
+"RB1";"10-14";"Ondartet svulst i kvindlige kønsorganer iøvrigt";-5,38169252494133;-17,1576067514233;8,06814914896918;0,414628309243167;92;"OK"
+"RB1";"5-9";"Ondartet svulst i kvindlige kønsorganer iøvrigt";-99,6306929256237;-99,6306929256237;-99,6306929256237;0;4;"OK"
+"RB1";"10-14";"Ondartet svulst i mandlige kønsorganer";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+The dependent variable is a constant. The estimation with fixed-effects cannot be done."
+"RB1";"5-9";"Ondartet svulst i mandlige kønsorganer";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+All observations are either fixed-effects singletons or are perfectly explained by the fixed-effects. The estimation
+cannot be done."
+"RB1";"10-14";"Ondartet svulst i urinorganer";5,22996659823072;-33,7861044015465;67,2359822690056;0,829235001148688;30;"OK"
+"RB1";"5-9";"Ondartet svulst i urinorganer";-1,23228053346564;-5,92483774716152;3,6943458295837;0,617590649806696;226;"OK"
+"RB1";"10-14";"Ondartet svulst i andre og uspecificeret organer";-0,113453302517363;-2,99219515999555;2,85071626560396;0,939352834637834;743;"OK"
+"RB1";"5-9";"Ondartet svulst i andre og uspecificeret organer";-2,11191355654268;-4,22253236587828;0,0452163150329365;0,0549399110455687;703;"OK"
+"RB1";"10-14";"Svulst i lymfe og bloddannende væv";-0,723082409737275;-2,47700542012039;1,06238440156792;0,424882473604048;801;"OK"
+"RB1";"5-9";"Svulst i lymfe og bloddannende væv";-0,362501995588216;-1,87862263363522;1,17704495230899;0,642494191904773;765;"OK"
+"RB1";"10-14";"Tyreotoksikose med/uden struma";0,725648433986237;-3,5715698934171;5,21436718645052;0,745154137546269;523;"OK"
+"RB1";"5-9";"Tyreotoksikose med/uden struma";5,39882537178866;-8,14794311284617;20,9435342683814;0,453779589938744;119;"OK"
+"RB1";"10-14";"Andre sygdomme i skjoldbruskkirtel";2,54819344043951;0,0200864780487198;5,14020081562079;0,0481807997044768;615;"OK"
+"RB1";"5-9";"Andre sygdomme i skjoldbruskkirtel";1,07444897117184;-1,43113046663678;3,64371919034874;0,404013821462964;239;"OK"
+"RB1";"10-14";"Sukkersyge";0,420050596492549;-0,553056989086531;1,40268022814407;0,398830675455506;872;"OK"
+"RB1";"5-9";"Sukkersyge";0,55272208866961;-0,28246448634246;1,3949037885761;0,195221388195124;842;"OK"
+"RB1";"10-14";"Andre endokrine/stofskift sygdomme";0,532794129201175;-0,0891887794148838;1,15864911866499;0,093308240473772;850;"OK"
+"RB1";"5-9";"Andre endokrine/stofskift sygdomme";0,248849013867281;-0,392975204596779;0,894808867626673;0,448187322542438;845;"OK"
+"RB1";"10-14";"Neuroser, forstyrrelser eller åndssvaghed";-0,284591363243403;-1,14085943181524;0,579093267935016;0,517175380820896;859;"OK"
+"RB1";"5-9";"Neuroser, forstyrrelser eller åndssvaghed";0,702306925024176;-0,905929026599739;2,33664355906724;0,394190899586204;842;"OK"
+"RB1";"10-14";"Andre sygdomme i nervesystemet";-0,0865031777501635;-0,677380160350405;0,507888971980486;0,774903473567597;872;"OK"
+"RB1";"5-9";"Andre sygdomme i nervesystemet";-0,254101388415628;-1,20304381291879;0,703955605602369;0,601899527991825;842;"OK"
+"RB1";"10-14";"Ikke-infektiøs tarmbetændelse mv.";1,21575309342428;0,500913530709068;1,93567714325975;0,000832469565491357;872;"OK"
+"RB1";"5-9";"Ikke-infektiøs tarmbetændelse mv.";0,838517748762624;-0,000966500192289832;1,68504940387315;0,0502612334877901;842;"OK"
+"RB1";"10-14";"Andre sygdomme i urinorganer";0,310206239689781;-0,853452658598308;1,48752271928427;0,602881071537915;872;"OK"
+"RB1";"5-9";"Andre sygdomme i urinorganer";0,428406015718585;-0,717401773389514;1,58743742621683;0,46527138273905;842;"OK"
+"RB2";"10-14";"Ondartet svulst i tarm, undtagen endetarm";-9,47164363585283;-19,9588340642852;2,38960427658137;0,113178025604589;54;"OK"
+"RB2";"5-9";"Ondartet svulst i tarm, undtagen endetarm";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+The dependent variable is a constant. The estimation with fixed-effects cannot be done."
+"RB2";"10-14";"Ondartet svulst i fordøjelses organer eller bughinde";122,667993296538;48,6653505932706;233,507673717155;0,000102826385366413;33;"OK"
+"RB2";"5-9";"Ondartet svulst i fordøjelses organer eller bughinde";-29,3399253650268;-55,3735552022067;11,880885202553;0,138555669004062;29;"OK"
+"RB2";"10-14";"Ondartet svulst i livmoder";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+All observations are either fixed-effects singletons or are perfectly explained by the fixed-effects. The estimation
+cannot be done."
+"RB2";"5-9";"Ondartet svulst i livmoder";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+All observations are either fixed-effects singletons or are perfectly explained by the fixed-effects. The estimation
+cannot be done."
+"RB2";"10-14";"Ondartet svulst i kvindlige kønsorganer iøvrigt";0,00140424485994828;-19,5559357796486;24,3134710791246;0,999899090315352;79;"OK"
+"RB2";"5-9";"Ondartet svulst i kvindlige kønsorganer iøvrigt";-99,9101053200871;-99,9101053200871;-99,9101053200871;0;4;"OK"
+"RB2";"10-14";"Ondartet svulst i mandlige kønsorganer";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+The dependent variable is a constant. The estimation with fixed-effects cannot be done."
+"RB2";"5-9";"Ondartet svulst i mandlige kønsorganer";NA;NA;NA;NA;NA;"in fepois(indlagte ~ nitrat + indkomst_1000 + offset...: 
+All observations are either fixed-effects singletons or are perfectly explained by the fixed-effects. The estimation
+cannot be done."
+"RB2";"10-14";"Ondartet svulst i urinorganer";-4,59580665718643;-53,0458734576888;93,847927278362;0,896510948475895;30;"OK"
+"RB2";"5-9";"Ondartet svulst i urinorganer";0,0246214876452155;-2,37150438456475;2,47955620617899;0,984122904175153;165;"OK"
+"RB2";"10-14";"Ondartet svulst i andre og uspecificeret organer";1,12640843331973;-1,18113342572702;3,48783422785213;0,341549723605526;596;"OK"
+"RB2";"5-9";"Ondartet svulst i andre og uspecificeret organer";-0,559863518387416;-2,47802641618671;1,39602778837737;0,572107528430943;569;"OK"
+"RB2";"10-14";"Svulst i lymfe og bloddannende væv";-0,181471350068785;-1,94361647727915;1,61234081744837;0,841575604415018;669;"OK"
+"RB2";"5-9";"Svulst i lymfe og bloddannende væv";-0,774634555309461;-2,4538821752477;0,933521160942097;0,371861676583969;647;"OK"
+"RB2";"10-14";"Tyreotoksikose med/uden struma";0,0516910616466193;-4,59097760996131;4,92027518500517;0,982992261473209;418;"OK"
+"RB2";"5-9";"Tyreotoksikose med/uden struma";2,0678719218066;-11,5510614165491;17,7837817558111;0,779384301595176;98;"OK"
+"RB2";"10-14";"Andre sygdomme i skjoldbruskkirtel";4,64229580578825;0,16244865849504;9,32250776775905;0,0420817781923725;502;"OK"
+"RB2";"5-9";"Andre sygdomme i skjoldbruskkirtel";3,90782755872916;0,0256289188713898;7,94070224473842;0,0484738703273635;216;"OK"
+"RB2";"10-14";"Sukkersyge";0,719371441793304;-0,0455141062544073;1,49011015287195;0,0653359871093139;725;"OK"
+"RB2";"5-9";"Sukkersyge";0,603909601533781;-0,135820512964158;1,34911916466991;0,109811242609191;697;"OK"
+"RB2";"10-14";"Andre endokrine/stofskift sygdomme";0,31388617939605;-0,39556852675503;1,02839413440998;0,386790018384686;708;"OK"
+"RB2";"5-9";"Andre endokrine/stofskift sygdomme";0,0473291524758945;-0,562628297232803;0,661028134005948;0,879457944996753;687;"OK"
+"RB2";"10-14";"Neuroser, forstyrrelser eller åndssvaghed";-0,217237372558099;-1,13294313533648;0,706949648493516;0,643837173867709;717;"OK"
+"RB2";"5-9";"Neuroser, forstyrrelser eller åndssvaghed";1,30342828987122;-0,43126982535362;3,06834851946558;0,14168478173657;688;"OK"
+"RB2";"10-14";"Andre sygdomme i nervesystemet";0,10235232355118;-0,42057648128826;0,628027223168726;0,701852005690864;725;"OK"
+"RB2";"5-9";"Andre sygdomme i nervesystemet";0,54816271970759;-0,100205123246322;1,20073858791618;0,0976706426525862;693;"OK"
+"RB2";"10-14";"Ikke-infektiøs tarmbetændelse mv.";0,889113997863111;0,255169097439745;1,52706753086262;0,00591566100232666;725;"OK"
+"RB2";"5-9";"Ikke-infektiøs tarmbetændelse mv.";0,546385131458527;-0,600095199106931;1,70608898724776;0,35170554407027;693;"OK"
+"RB2";"10-14";"Andre sygdomme i urinorganer";0,611028546089032;-1,22724663053363;2,48351614982047;0,517316750161666;717;"OK"
+"RB2";"5-9";"Andre sygdomme i urinorganer";1,02422372867437;0,340058445723534;1,71305396938628;0,00329083192883768;701;"OK"
